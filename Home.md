@@ -1,7 +1,7 @@
 
 # Views System
 
-Extends the Views module and provides additional fields, filter criteria, and sort criteria for Modules/Themes/Theme engines.
+Extends the Views module and provides fields, filter criteria, and sort criteria for Modules/Themes/Theme engines.
 
 It includes the following features:
 
@@ -42,7 +42,7 @@ It includes the following features:
   A list of available features of this theme.
 
 - **Filename**  
-  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+  The path of the primary file for this item, relative to the Backdrop root; e.g. modules/node/node.module.
 
 - **Hidden regions**  
   A list of hidden regions of this theme.
@@ -150,7 +150,7 @@ It includes the following features:
   The engine of this theme.
 
 - **Filename**  
-  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+  The path of the primary file for this item, relative to the Backdrop root; e.g. modules/node/node.module.
 
 - **Info**  
   A serialized array containing information from this item's .info file; keys can include name, description, package, version, core, dependencies, and php.
@@ -237,7 +237,7 @@ It includes the following features:
   The engine of this theme.
 
 - **Filename**  
-  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+  The path of the primary file for this item, relative to the Backdrop root; e.g. modules/node/node.module.
 
 - **Info**  
   A serialized array containing information from this item's .info file; keys can include name, description, package, version, core, dependencies, and php.
