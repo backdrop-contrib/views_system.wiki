@@ -8,98 +8,287 @@ It includes the following features:
 
 ### Fields
 
-- **System: Backdrop core**  
-  Boolean indicating whether this module or theme is part of Backdrop core.
+- **Administration theme**  
+  Boolean indicating whether or not this theme is the administration theme.
 
-- **System: Bootstrap**  
+- **Base theme**  
+  The base theme of this theme.
+
+- **Bootstrap**  
   Boolean indicating whether this module is loaded during Backdrop's early bootstrapping phase (e.g. even before the page cache is consulted).
 
-- **System: Description**  
-  The brief description of the module or theme.
+- **Configure**  
+  The path of this module's (main) configuration page.
 
-- **System: Hidden**  
-  Boolean indicating whether this module or theme is hidden.
+- **Core**  
+  The version of Backdrop that this item is for.
 
-- **System: Info**  
-  A serialized array containing information from the module's .info file; keys can include name, description, package, version, core, dependencies, and php.
+- **Datestamp**  
+  The release date of this item.
 
-- **System: Modification time**  
-  The info file modification time of the module or theme.
+- **Default theme**  
+  Boolean indicating whether or not this theme is the default theme.
 
-- **System: Name**  
-  The human readable name of the module or theme.
+- **Dependencies**  
+  A list of other modules that this module requires.
 
-- **System: Owner**  
+- **Description**  
+  The brief description of this item.
+
+- **Engine**  
+  The engine of this theme.
+
+- **Features**  
+  A list of available features of this theme.
+
+- **Filename**  
+  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+
+- **Hidden regions**  
+  A list of hidden regions of this theme.
+
+- **Info**  
+  A serialized array containing information from this item's .info file; keys can include name, description, package, version, core, dependencies, and php.
+
+- **Label**  
+  The human readable name of this item.
+
+- **Modification time**  
+  The info file modification time of this item.
+
+- **Name**  
+  The name of this item; e.g. node.
+
+- **Origin**  
+  The origin of this item, either core or extension.
+
+- **Owner**  
   A theme's 'parent'. Can be either a theme or an engine.
 
-- **System: Package**  
-  The name of the package the module belongs to.
+- **Package**  
+  The name of the package this module belongs to.
 
-- **System: PHP**  
-  The minimum PHP version that the module or theme requires.
+- **PHP**  
+  The minimum PHP version that this item requires.
 
-- **System: Project**  
-  The name of the project the module or themes belongs to.
+- **Project**  
+  The name of the project this module belongs to.
 
-- **System: Timestamp**  
-  The release date of the module or theme.
+- **Project Status Url**  
+  The URL to check for updates for the custom item.
 
-- **System: Version**  
-  The version of the module or theme.
+- **Regions**  
+  A list of regions of this theme.
 
-- **System: Weight**  
+- **Required**  
+  Boolean indicating whether or not this item is absolutely required.
+
+- **Required by**  
+  A full list of other items that depends on this item.
+
+- **Requires**  
+  A full list of other items that this item requires.
+
+- **Schema version**  
+  The module's database schema version number. -1 if the module is not installed (its tables do not exist); 0 or the largest N of the module's hook_update_N() function that has either been run or existed when the module was first installed.
+
+- **Screenshot**  
+  The thumbnail image of this theme.
+
+- **Scripts**  
+  A list of JavaScript files of this item.
+
+- **Settings**  
+  A list of settings of this theme.
+
+- **Stylesheets**  
+  A list of stylesheets of this item.
+
+- **Status**  
+  Boolean indicating whether or not this item is enabled.
+
+- **Type**  
+  The type of this item, either module, theme, or theme_engine.
+
+- **Version**  
+  The version of this item.
+
+- **Visible**  
+  Boolean indicating whether or not this item is visible on the modules and themes page.
+
+- **Weight**  
   The order in which this module's hooks should be invoked relative to other modules. Equal-weighted modules are ordered by name.
 
 
 ### Filter criteria
 
-- **System: Backdrop core**  
-  Boolean indicating whether this module or theme is part of Backdrop core.
+- **Administration theme**  
+  Boolean indicating whether or not this theme is the administration theme.
 
-- **System: Bootstrap**  
+- **Base theme**  
+  The base theme of this theme.
+
+- **Bootstrap**  
   Boolean indicating whether this module is loaded during Backdrop's early bootstrapping phase (e.g. even before the page cache is consulted).
 
-- **System: Hidden**  
-  Boolean indicating whether this module or theme is hidden.
+- **Configure**  
+  The path of this module's (main) configuration page.
 
-- **System: Info**  
-  A serialized array containing information from the module's .info file; keys can include name, description, package, version, core, dependencies, and php.
+- **Core**  
+  The version of Backdrop that this item is for.
 
-- **System: Owner**  
+- **Datestamp**  
+  The release date of this item.
+
+- **Default theme**  
+  Boolean indicating whether or not this theme is the default theme.
+
+- **Description**  
+  The brief description of this item.
+
+- **Engine**  
+  The engine of this theme.
+
+- **Filename**  
+  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+
+- **Info**  
+  A serialized array containing information from this item's .info file; keys can include name, description, package, version, core, dependencies, and php.
+
+- **Label**  
+  The human readable name of this item.
+
+- **Modification time**  
+  The info file modification time of this item.
+
+- **Name**  
+  The name of this item; e.g. node.
+
+- **Origin**  
+  The origin of this item, either core or extension.
+
+- **Owner**  
   A theme's 'parent'. Can be either a theme or an engine.
 
-- **System: Weight**  
+- **Package**  
+  The name of the package this module belongs to.
+
+- **PHP**  
+  The minimum PHP version that this item requires.
+
+- **Project**  
+  The name of the project this module belongs to.
+
+- **Project Status Url**  
+  The URL to check for updates for the custom item.
+
+- **Required**  
+  Boolean indicating whether or not this item is absolutely required.
+
+- **Schema version**  
+  The module's database schema version number. -1 if the module is not installed (its tables do not exist); 0 or the largest N of the module's hook_update_N() function that has either been run or existed when the module was first installed.
+
+- **Screenshot**  
+  The thumbnail image of this theme.
+
+- **Status**  
+  Boolean indicating whether or not this item is enabled.
+
+- **Type**  
+  The type of this item, either module, theme, or theme_engine.
+
+- **Version**  
+  The version of this item.
+
+- **Visible**  
+  Boolean indicating whether or not this item is visible on the modules and themes page.
+
+- **Weight**  
   The order in which this module's hooks should be invoked relative to other modules. Equal-weighted modules are ordered by name.
 
 
 ### Sort criteria
 
-- **System: Backdrop core**  
-  Boolean indicating whether this module or theme is part of Backdrop core.
+- **Administration theme**  
+  Boolean indicating whether or not this theme is the administration theme.
 
-- **System: Bootstrap**  
+- **Base theme**  
+  The base theme of this theme.
+
+- **Bootstrap**  
   Boolean indicating whether this module is loaded during Backdrop's early bootstrapping phase (e.g. even before the page cache is consulted).
 
-- **System: Hidden**  
-  Boolean indicating whether this module or theme is hidden.
+- **Configure**  
+  The path of this module's (main) configuration page.
 
-- **System: Modification time**  
-  The info file modification time of the module or theme.
+- **Core**  
+  The version of Backdrop that this item is for.
 
-- **System: Name**  
-  The human readable name of the module or theme.
+- **Datestamp**  
+  The release date of this item.
 
-- **System: Owner**  
+- **Default theme**  
+  Boolean indicating whether or not this theme is the default theme.
+
+- **Description**  
+  The brief description of this item.
+
+- **Engine**  
+  The engine of this theme.
+
+- **Filename**  
+  The path of the primary file for this item, relative to the Drupal root; e.g. modules/node/node.module.
+
+- **Info**  
+  A serialized array containing information from this item's .info file; keys can include name, description, package, version, core, dependencies, and php.
+
+- **Label**  
+  The human readable name of this item.
+
+- **Modification time**  
+  The info file modification time of this item.
+
+- **Name**  
+  The name of this item; e.g. node.
+
+- **Origin**  
+  The origin of this item, either core or extension.
+
+- **Owner**  
   A theme's 'parent'. Can be either a theme or an engine.
 
-- **System: Package**  
-  The name of the package the module belongs to.
+- **Package**  
+  The name of the package this module belongs to.
 
-- **System: Project**  
-  The name of the project the module or themes belongs to.
+- **PHP**  
+  The minimum PHP version that this item requires.
 
-- **System: Timestamp**  
-  The release date of the module or theme.
+- **Project**  
+  The name of the project this module belongs to.
 
-- **System: Weight**  
+- **Project Status Url**  
+  The URL to check for updates for the custom item.
+
+- **Required**  
+  Boolean indicating whether or not this item is absolutely required.
+
+- **Schema version**  
+  The module's database schema version number. -1 if the module is not installed (its tables do not exist); 0 or the largest N of the module's hook_update_N() function that has either been run or existed when the module was first installed.
+
+- **Screenshot**  
+  The thumbnail image of this theme.
+
+- **Status**  
+  Boolean indicating whether or not this item is enabled.
+
+- **Type**  
+  The type of this item, either module, theme, or theme_engine.
+
+- **Version**  
+  The version of this item.
+
+- **Visible**  
+  Boolean indicating whether or not this item is visible on the modules and themes page.
+
+- **Weight**  
   The order in which this module's hooks should be invoked relative to other modules. Equal-weighted modules are ordered by name.
