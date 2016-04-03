@@ -52,6 +52,9 @@ The following filter criteria are available:
 - **Name**  
   The name of this item; e.g. node.
 
+- **Operations**  
+  Operation links for this item.
+
 - **Origin**  
   The origin of this item, either core or extension.
 
